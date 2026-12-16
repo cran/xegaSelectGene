@@ -33,10 +33,10 @@ EvalGeneR(g2, lF)
 \seealso{
 EvalGeneU
 
-Other Evaluation Functions: 
-\code{\link{EvalGene}()},
-\code{\link{EvalGeneDet}()},
-\code{\link{EvalGeneStoch}()},
-\code{\link{EvalGeneU}()}
+Other Evaluation Functions:
+\code{\link[=EvalGene]{EvalGene()}},
+\code{\link[=EvalGeneDet]{EvalGeneDet()}},
+\code{\link[=EvalGeneStoch]{EvalGeneStoch()}},
+\code{\link[=EvalGeneU]{EvalGeneU()}}
 }
 \concept{Evaluation Functions}

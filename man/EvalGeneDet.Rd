@@ -35,10 +35,10 @@ g2a<-EvalGeneDet(g2, lF)
 EvalGeneDet(g2a, lF)
 }
 \seealso{
-Other Evaluation Functions: 
-\code{\link{EvalGene}()},
-\code{\link{EvalGeneR}()},
-\code{\link{EvalGeneStoch}()},
-\code{\link{EvalGeneU}()}
+Other Evaluation Functions:
+\code{\link[=EvalGene]{EvalGene()}},
+\code{\link[=EvalGeneR]{EvalGeneR()}},
+\code{\link[=EvalGeneStoch]{EvalGeneStoch()}},
+\code{\link[=EvalGeneU]{EvalGeneU()}}
 }
 \concept{Evaluation Functions}

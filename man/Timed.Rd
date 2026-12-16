@@ -30,9 +30,9 @@ A timed function.
     testTimer("TimeUsed")
 }
 \seealso{
-Other Performance Measurement: 
-\code{\link{Counted}()},
-\code{\link{newCounter}()},
-\code{\link{newTimer}()}
+Other Performance Measurement:
+\code{\link[=Counted]{Counted()}},
+\code{\link[=newCounter]{newCounter()}},
+\code{\link[=newTimer]{newTimer()}}
 }
 \concept{Performance Measurement}

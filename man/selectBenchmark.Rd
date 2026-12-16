@@ -35,10 +35,10 @@ selectBenchmark(method="SUS", continuation=TRUE, limit=c(5000, 10000, 15000))
 selectBenchmark(method="SUS", continuation=FALSE, limit=seq(from=100, to=1000, length.out=5))
 }
 \seealso{
-Other Benchmark Selection Functions: 
-\code{\link{predictSelectTime}()},
-\code{\link{runOneBenchmark}()},
-\code{\link{runSelectBenchmarks}()},
-\code{\link{testSelectGene}()}
+Other Benchmark Selection Functions:
+\code{\link[=predictSelectTime]{predictSelectTime()}},
+\code{\link[=runOneBenchmark]{runOneBenchmark()}},
+\code{\link[=runSelectBenchmarks]{runSelectBenchmarks()}},
+\code{\link[=testSelectGene]{testSelectGene()}}
 }
 \concept{Benchmark Selection Functions}

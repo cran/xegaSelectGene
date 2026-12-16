@@ -58,10 +58,10 @@ g5<-EvalGeneStoch(g4, lF)
 g5
 }
 \seealso{
-Other Evaluation Functions: 
-\code{\link{EvalGene}()},
-\code{\link{EvalGeneDet}()},
-\code{\link{EvalGeneR}()},
-\code{\link{EvalGeneU}()}
+Other Evaluation Functions:
+\code{\link[=EvalGene]{EvalGene()}},
+\code{\link[=EvalGeneDet]{EvalGeneDet()}},
+\code{\link[=EvalGeneR]{EvalGeneR()}},
+\code{\link[=EvalGeneU]{EvalGeneU()}}
 }
 \concept{Evaluation Functions}

@@ -50,10 +50,10 @@ Wenstop, Fred (1980)
          <doi:10.1016/0165-0114(80)90031-7>
 }
 \seealso{
-Other Scaling: 
-\code{\link{ContinuousScaleFitness}()},
-\code{\link{DispersionRatio}()},
-\code{\link{ScalingFitness}()},
-\code{\link{ThresholdScaleFitness}()}
+Other Scaling:
+\code{\link[=ContinuousScaleFitness]{ContinuousScaleFitness()}},
+\code{\link[=DispersionRatio]{DispersionRatio()}},
+\code{\link[=ScalingFitness]{ScalingFitness()}},
+\code{\link[=ThresholdScaleFitness]{ThresholdScaleFitness()}}
 }
 \concept{Scaling}

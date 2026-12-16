@@ -57,10 +57,10 @@ EvalGeneU(g1, lF)
 EvalGeneU(g2, lF)
 }
 \seealso{
-Other Evaluation Functions: 
-\code{\link{EvalGene}()},
-\code{\link{EvalGeneDet}()},
-\code{\link{EvalGeneR}()},
-\code{\link{EvalGeneStoch}()}
+Other Evaluation Functions:
+\code{\link[=EvalGene]{EvalGene()}},
+\code{\link[=EvalGeneDet]{EvalGeneDet()}},
+\code{\link[=EvalGeneR]{EvalGeneR()}},
+\code{\link[=EvalGeneStoch]{EvalGeneStoch()}}
 }
 \concept{Evaluation Functions}

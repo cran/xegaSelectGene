@@ -52,14 +52,14 @@ lF$RDM<-parm(0.8)
 ThresholdScaleFitness(fit, lF)
 }
 \seealso{
-Other Scaling: 
-\code{\link{ContinuousScaleFitness}()},
-\code{\link{DispersionRatio}()},
-\code{\link{ScaleFitness}()},
-\code{\link{ScalingFitness}()}
+Other Scaling:
+\code{\link[=ContinuousScaleFitness]{ContinuousScaleFitness()}},
+\code{\link[=DispersionRatio]{DispersionRatio()}},
+\code{\link[=ScaleFitness]{ScaleFitness()}},
+\code{\link[=ScalingFitness]{ScalingFitness()}}
 
-Other Adaptive Parameter: 
-\code{\link{ContinuousScaleFitness}()}
+Other Adaptive Parameter:
+\code{\link[=ContinuousScaleFitness]{ContinuousScaleFitness()}}
 }
 \concept{Adaptive Parameter}
 \concept{Scaling}

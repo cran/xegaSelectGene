@@ -27,10 +27,10 @@ fit
 ScalingFitness(fit, lF)
 }
 \seealso{
-Other Scaling: 
-\code{\link{ContinuousScaleFitness}()},
-\code{\link{DispersionRatio}()},
-\code{\link{ScaleFitness}()},
-\code{\link{ThresholdScaleFitness}()}
+Other Scaling:
+\code{\link[=ContinuousScaleFitness]{ContinuousScaleFitness()}},
+\code{\link[=DispersionRatio]{DispersionRatio()}},
+\code{\link[=ScaleFitness]{ScaleFitness()}},
+\code{\link[=ThresholdScaleFitness]{ThresholdScaleFitness()}}
 }
 \concept{Scaling}

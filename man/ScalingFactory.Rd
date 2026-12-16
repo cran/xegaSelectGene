@@ -46,9 +46,9 @@ Scale<-ScalingFactory("ConstantScaling")
 Scale(fit, lF)
 }
 \seealso{
-Other Configuration: 
-\code{\link{DispersionMeasureFactory}()},
-\code{\link{EvalGeneFactory}()},
-\code{\link{SelectGeneFactory}()}
+Other Configuration:
+\code{\link[=DispersionMeasureFactory]{DispersionMeasureFactory()}},
+\code{\link[=EvalGeneFactory]{EvalGeneFactory()}},
+\code{\link[=SelectGeneFactory]{SelectGeneFactory()}}
 }
 \concept{Configuration}

@@ -65,9 +65,9 @@ fit<-sample(10, 15, replace=TRUE)
 SelectGene(fit, lFselectGenes) 
 }
 \seealso{
-Other Configuration: 
-\code{\link{DispersionMeasureFactory}()},
-\code{\link{EvalGeneFactory}()},
-\code{\link{ScalingFactory}()}
+Other Configuration:
+\code{\link[=DispersionMeasureFactory]{DispersionMeasureFactory()}},
+\code{\link[=EvalGeneFactory]{EvalGeneFactory()}},
+\code{\link[=ScalingFactory]{ScalingFactory()}}
 }
 \concept{Configuration}

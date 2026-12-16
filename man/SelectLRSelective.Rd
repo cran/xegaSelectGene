@@ -43,20 +43,21 @@ Why Rank-Based Allocation of Reproductive Trials is Best.
      (ISBN:1-55860-066-3)
 }
 \seealso{
-Other Selection Functions: 
-\code{\link{SelectDuel}()},
-\code{\link{SelectLinearRankTSR}()},
-\code{\link{SelectPropFit}()},
-\code{\link{SelectPropFitDiff}()},
-\code{\link{SelectPropFitDiffM}()},
-\code{\link{SelectPropFitDiffOnln}()},
-\code{\link{SelectPropFitM}()},
-\code{\link{SelectPropFitOnln}()},
-\code{\link{SelectSTournament}()},
-\code{\link{SelectSUS}()},
-\code{\link{SelectTopK}()},
-\code{\link{SelectTournament}()},
-\code{\link{SelectUniform}()},
-\code{\link{SelectUniformP}()}
+Other Selection Functions:
+\code{\link[=SelectDuel]{SelectDuel()}},
+\code{\link[=SelectLinearRankTSR]{SelectLinearRankTSR()}},
+\code{\link[=SelectPropFit]{SelectPropFit()}},
+\code{\link[=SelectPropFitDiff]{SelectPropFitDiff()}},
+\code{\link[=SelectPropFitDiffM]{SelectPropFitDiffM()}},
+\code{\link[=SelectPropFitDiffOnln]{SelectPropFitDiffOnln()}},
+\code{\link[=SelectPropFitM]{SelectPropFitM()}},
+\code{\link[=SelectPropFitOnln]{SelectPropFitOnln()}},
+\code{\link[=SelectRndTopK]{SelectRndTopK()}},
+\code{\link[=SelectSTournament]{SelectSTournament()}},
+\code{\link[=SelectSUS]{SelectSUS()}},
+\code{\link[=SelectTopK]{SelectTopK()}},
+\code{\link[=SelectTournament]{SelectTournament()}},
+\code{\link[=SelectUniform]{SelectUniform()}},
+\code{\link[=SelectUniformP]{SelectUniformP()}}
 }
 \concept{Selection Functions}

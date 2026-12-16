@@ -41,10 +41,10 @@ runSelectBenchmarks(lim=c(10, 100), both=TRUE, verbose=TRUE)
 runSelectBenchmarks(lim=c(10, 100), both=FALSE)
 }
 \seealso{
-Other Benchmark Selection Functions: 
-\code{\link{predictSelectTime}()},
-\code{\link{runOneBenchmark}()},
-\code{\link{selectBenchmark}()},
-\code{\link{testSelectGene}()}
+Other Benchmark Selection Functions:
+\code{\link[=predictSelectTime]{predictSelectTime()}},
+\code{\link[=runOneBenchmark]{runOneBenchmark()}},
+\code{\link[=selectBenchmark]{selectBenchmark()}},
+\code{\link[=testSelectGene]{testSelectGene()}}
 }
 \concept{Benchmark Selection Functions}

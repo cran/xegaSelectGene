@@ -53,10 +53,10 @@ testSelectGene(fit2, method="Tournament", howOften=100)
 testSelectGene(fit3, method="Tournament", howOften=10) 
 }
 \seealso{
-Other Benchmark Selection Functions: 
-\code{\link{predictSelectTime}()},
-\code{\link{runOneBenchmark}()},
-\code{\link{runSelectBenchmarks}()},
-\code{\link{selectBenchmark}()}
+Other Benchmark Selection Functions:
+\code{\link[=predictSelectTime]{predictSelectTime()}},
+\code{\link[=runOneBenchmark]{runOneBenchmark()}},
+\code{\link[=runSelectBenchmarks]{runSelectBenchmarks()}},
+\code{\link[=selectBenchmark]{selectBenchmark()}}
 }
 \concept{Benchmark Selection Functions}

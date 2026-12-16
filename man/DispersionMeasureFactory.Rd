@@ -41,9 +41,9 @@ dm<-DispersionMeasureFactory("range")
 dm(populationStats)
 }
 \seealso{
-Other Configuration: 
-\code{\link{EvalGeneFactory}()},
-\code{\link{ScalingFactory}()},
-\code{\link{SelectGeneFactory}()}
+Other Configuration:
+\code{\link[=EvalGeneFactory]{EvalGeneFactory()}},
+\code{\link[=ScalingFactory]{ScalingFactory()}},
+\code{\link[=SelectGeneFactory]{SelectGeneFactory()}}
 }
 \concept{Configuration}

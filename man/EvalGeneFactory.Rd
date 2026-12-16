@@ -60,9 +60,9 @@ g3<-EvalGene(g2, lF)
 g3
 }
 \seealso{
-Other Configuration: 
-\code{\link{DispersionMeasureFactory}()},
-\code{\link{ScalingFactory}()},
-\code{\link{SelectGeneFactory}()}
+Other Configuration:
+\code{\link[=DispersionMeasureFactory]{DispersionMeasureFactory()}},
+\code{\link[=ScalingFactory]{ScalingFactory()}},
+\code{\link[=SelectGeneFactory]{SelectGeneFactory()}}
 }
 \concept{Configuration}

@@ -709,6 +709,39 @@ b<-(f$ix[1:min(lF$TopK(),length(fit))])
 rep(b, ceiling(size/length(b)))[1:size]
 }
 
+#' A random gene is selected from the best k genes.
+#'
+#' @description \code{SelectRndTopK} implements the selection
+#'      of one or more random genes out of the top K genes.
+#'      Selection is with equal probability with replacement.
+#'               
+#' @details For implementing migration in island models 
+#'          and  best differential evolution operators.
+#'          For concentration of trials on a small set of good genes
+#'          for exploiting convexity.                
+#'
+#' @param fit    Fitness vector.
+#' @param lF     Local configuration.
+#' @param size   Size of return vector (default: 1).
+#'
+#' @return The index vector of selected genes.
+#'
+#' @family Selection Functions
+#'
+#' @examples
+#' fit<-sample(10, 15, replace=TRUE)
+#' fit
+#' SelectRndTopK(fit, NewlFselectGenes()) 
+#' SelectRndTopK(fit, NewlFselectGenes(), size=3) 
+#' SelectRndTopK((-1)*fit, NewlFselectGenes(), size=length(fit)) 
+#' @importFrom stats runif
+#' @export
+SelectRndTopK<- function(fit, lF, size=1) {
+f<-sort(fit, decreasing=TRUE, index.return=TRUE)
+b<-(f$ix[1:min(lF$TopK(),length(fit))])
+b[sample(length(b), size=size, replace=TRUE)] 
+}
+
 #' Linear rank selection with interpolated target sampling rates.
 #'
 #' @description \code{SelectLinearRankTSR()} implements selection
@@ -915,6 +948,7 @@ if (method=="LRSelective") {f<- SelectLRSelective}
 if (method=="LRTSR") {f<- SelectLinearRankTSR}
 if (method=="SUS") {f<- SelectSUS}
 if (method=="TopK") {f<- SelectTopK}
+if (method=="RndTopK") {f<- SelectRndTopK}
 if (!exists("f", inherits=FALSE)) 
 	{stop("Selection label ", method, " does not exist")}
 return(f)

@@ -38,4 +38,7 @@ Version 1.0.0.4 (2024-02-12)
 - SelectTopK: Deterministic. Best (Worst) K genes.
 - NewlFSeclectGenes:  TopK() added for SelectTopK.
 
+Version 1.0.0.5 (2026-12-08)
+
+- SelectRndTopK: Select with equal probability from best (worst) K genes.
 

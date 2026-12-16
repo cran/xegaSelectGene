@@ -1,6 +1,6 @@
 Package: xegaSelectGene
 Title: Selection of Genes and Gene Representation Independent Functions
-Version: 1.0.0.4
+Version: 1.0.0.5
 Authors@R: 
     person(given = "Andreas",
            family = "Geyer-Schulz",
@@ -9,7 +9,7 @@ Authors@R:
     comment = c(ORCID = "0009-0000-5237-3579"))
 Description: This collection of gene representation-independent 
              mechanisms for evolutionary and genetic algorithms
-             for the R-package xega <https://CRAN.R-project.org/package=xega> 
+             for the R-package 'xega' <https://CRAN.R-project.org/package=xega> 
              contains four groups of functions:
              First, functions for selecting a gene 
              in a population of genes according to its fitness value
@@ -29,7 +29,7 @@ Description: This collection of gene representation-independent
              for function optimization, combinatorial optimization, and
              grammar-based genetic programming and grammatical evolution
              is provided for tutorial examples.
-             For xega's architecture, 
+             For 'xega''s architecture, 
              see Geyer-Schulz, A. (2025) <doi:10.5445/IR/1000187255>.
              The methods in the package are described by the following
              references:
@@ -52,15 +52,15 @@ Description: This collection of gene representation-independent
 License: MIT + file LICENSE
 URL: https://github.com/ageyerschulz/xegaSelectGene
 Encoding: UTF-8
-RoxygenNote: 7.3.3
 Suggests: testthat (>= 3.0.0)
 Collate: 'evalGene.R' 'scaling.R' 'selectGene.R'
         'selectGeneBenchmark.R' 'timer.R' 'DeJongF4.R' 'Parabola2D.R'
         'newXOR.R' 'newTSP.R' 'xegaSelectGene-package.R'
+Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-02-13 15:55:37 UTC; dj2333
+Packaged: 2026-12-16 13:36:55 UTC; dj2333
 Author: Andreas Geyer-Schulz [aut, cre] (ORCID:
     <https://orcid.org/0009-0000-5237-3579>)
 Maintainer: Andreas Geyer-Schulz <Andreas.Geyer-Schulz@kit.edu>
 Repository: CRAN
-Date/Publication: 2026-02-13 17:50:02 UTC
+Date/Publication: 2026-12-16 19:00:02 UTC

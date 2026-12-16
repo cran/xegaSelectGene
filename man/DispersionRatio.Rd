@@ -47,10 +47,10 @@ F$ScalingDelay<-function() {2}
 DispersionRatio(p, dm, F)
 }
 \seealso{
-Other Scaling: 
-\code{\link{ContinuousScaleFitness}()},
-\code{\link{ScaleFitness}()},
-\code{\link{ScalingFitness}()},
-\code{\link{ThresholdScaleFitness}()}
+Other Scaling:
+\code{\link[=ContinuousScaleFitness]{ContinuousScaleFitness()}},
+\code{\link[=ScaleFitness]{ScaleFitness()}},
+\code{\link[=ScalingFitness]{ScalingFitness()}},
+\code{\link[=ThresholdScaleFitness]{ThresholdScaleFitness()}}
 }
 \concept{Scaling}

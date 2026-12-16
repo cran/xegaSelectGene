@@ -44,10 +44,10 @@ summary(c$model)
 c$predicted
 }
 \seealso{
-Other Benchmark Selection Functions: 
-\code{\link{runOneBenchmark}()},
-\code{\link{runSelectBenchmarks}()},
-\code{\link{selectBenchmark}()},
-\code{\link{testSelectGene}()}
+Other Benchmark Selection Functions:
+\code{\link[=runOneBenchmark]{runOneBenchmark()}},
+\code{\link[=runSelectBenchmarks]{runSelectBenchmarks()}},
+\code{\link[=selectBenchmark]{selectBenchmark()}},
+\code{\link[=testSelectGene]{testSelectGene()}}
 }
 \concept{Benchmark Selection Functions}

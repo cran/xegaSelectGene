@@ -28,14 +28,14 @@ fit
 ContinuousScaleFitness(fit, lF)
 }
 \seealso{
-Other Scaling: 
-\code{\link{DispersionRatio}()},
-\code{\link{ScaleFitness}()},
-\code{\link{ScalingFitness}()},
-\code{\link{ThresholdScaleFitness}()}
+Other Scaling:
+\code{\link[=DispersionRatio]{DispersionRatio()}},
+\code{\link[=ScaleFitness]{ScaleFitness()}},
+\code{\link[=ScalingFitness]{ScalingFitness()}},
+\code{\link[=ThresholdScaleFitness]{ThresholdScaleFitness()}}
 
-Other Adaptive Parameter: 
-\code{\link{ThresholdScaleFitness}()}
+Other Adaptive Parameter:
+\code{\link[=ThresholdScaleFitness]{ThresholdScaleFitness()}}
 }
 \concept{Adaptive Parameter}
 \concept{Scaling}

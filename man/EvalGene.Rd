@@ -35,10 +35,10 @@ g2<-EvalGene(g1, lF)
 g2
 }
 \seealso{
-Other Evaluation Functions: 
-\code{\link{EvalGeneDet}()},
-\code{\link{EvalGeneR}()},
-\code{\link{EvalGeneStoch}()},
-\code{\link{EvalGeneU}()}
+Other Evaluation Functions:
+\code{\link[=EvalGeneDet]{EvalGeneDet()}},
+\code{\link[=EvalGeneR]{EvalGeneR()}},
+\code{\link[=EvalGeneStoch]{EvalGeneStoch()}},
+\code{\link[=EvalGeneU]{EvalGeneU()}}
 }
 \concept{Evaluation Functions}

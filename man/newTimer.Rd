@@ -68,9 +68,9 @@ newTimer()
    a("Count")
 }
 \seealso{
-Other Performance Measurement: 
-\code{\link{Counted}()},
-\code{\link{Timed}()},
-\code{\link{newCounter}()}
+Other Performance Measurement:
+\code{\link[=Counted]{Counted()}},
+\code{\link[=Timed]{Timed()}},
+\code{\link[=newCounter]{newCounter()}}
 }
 \concept{Performance Measurement}

@@ -52,14 +52,14 @@ PhD thesis, Michigan, Ann Arbor, pp. 203-206.
 <https://deepblue.lib.umich.edu/handle/2027.42/4507>
 }
 \seealso{
-Other Problem Environments: 
-\code{\link{DelayedPFactory}()},
-\code{\link{Parabola2DEarlyFactory}()},
-\code{\link{Parabola2DErrFactory}()},
-\code{\link{Parabola2DFactory}()},
+Other Problem Environments:
+\code{\link[=DelayedPFactory]{DelayedPFactory()}},
+\code{\link[=Parabola2DEarlyFactory]{Parabola2DEarlyFactory()}},
+\code{\link[=Parabola2DErrFactory]{Parabola2DErrFactory()}},
+\code{\link[=Parabola2DFactory]{Parabola2DFactory()}},
 \code{\link{envXOR}},
 \code{\link{lau15}},
-\code{\link{newEnvXOR}()},
-\code{\link{newTSP}()}
+\code{\link[=newEnvXOR]{newEnvXOR()}},
+\code{\link[=newTSP]{newTSP()}}
 }
 \concept{Problem Environments}

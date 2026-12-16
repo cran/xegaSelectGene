@@ -52,10 +52,10 @@ runOneBenchmark("Duel", 5, both=FALSE)
 runOneBenchmark("PropFitDiffOnln")
 }
 \seealso{
-Other Benchmark Selection Functions: 
-\code{\link{predictSelectTime}()},
-\code{\link{runSelectBenchmarks}()},
-\code{\link{selectBenchmark}()},
-\code{\link{testSelectGene}()}
+Other Benchmark Selection Functions:
+\code{\link[=predictSelectTime]{predictSelectTime()}},
+\code{\link[=runSelectBenchmarks]{runSelectBenchmarks()}},
+\code{\link[=selectBenchmark]{selectBenchmark()}},
+\code{\link[=testSelectGene]{testSelectGene()}}
 }
 \concept{Benchmark Selection Functions}

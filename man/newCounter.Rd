@@ -45,9 +45,9 @@ Generate a counter:
    a("Show")
 }
 \seealso{
-Other Performance Measurement: 
-\code{\link{Counted}()},
-\code{\link{Timed}()},
-\code{\link{newTimer}()}
+Other Performance Measurement:
+\code{\link[=Counted]{Counted()}},
+\code{\link[=Timed]{Timed()}},
+\code{\link[=newTimer]{newTimer()}}
 }
 \concept{Performance Measurement}

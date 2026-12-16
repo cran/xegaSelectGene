@@ -47,20 +47,21 @@ Holland, John (1975):
              (ISBN:0-472-08460-7)
 }
 \seealso{
-Other Selection Functions: 
-\code{\link{SelectDuel}()},
-\code{\link{SelectLRSelective}()},
-\code{\link{SelectLinearRankTSR}()},
-\code{\link{SelectPropFit}()},
-\code{\link{SelectPropFitDiff}()},
-\code{\link{SelectPropFitDiffM}()},
-\code{\link{SelectPropFitDiffOnln}()},
-\code{\link{SelectPropFitM}()},
-\code{\link{SelectSTournament}()},
-\code{\link{SelectSUS}()},
-\code{\link{SelectTopK}()},
-\code{\link{SelectTournament}()},
-\code{\link{SelectUniform}()},
-\code{\link{SelectUniformP}()}
+Other Selection Functions:
+\code{\link[=SelectDuel]{SelectDuel()}},
+\code{\link[=SelectLRSelective]{SelectLRSelective()}},
+\code{\link[=SelectLinearRankTSR]{SelectLinearRankTSR()}},
+\code{\link[=SelectPropFit]{SelectPropFit()}},
+\code{\link[=SelectPropFitDiff]{SelectPropFitDiff()}},
+\code{\link[=SelectPropFitDiffM]{SelectPropFitDiffM()}},
+\code{\link[=SelectPropFitDiffOnln]{SelectPropFitDiffOnln()}},
+\code{\link[=SelectPropFitM]{SelectPropFitM()}},
+\code{\link[=SelectRndTopK]{SelectRndTopK()}},
+\code{\link[=SelectSTournament]{SelectSTournament()}},
+\code{\link[=SelectSUS]{SelectSUS()}},
+\code{\link[=SelectTopK]{SelectTopK()}},
+\code{\link[=SelectTournament]{SelectTournament()}},
+\code{\link[=SelectUniform]{SelectUniform()}},
+\code{\link[=SelectUniformP]{SelectUniformP()}}
 }
 \concept{Selection Functions}

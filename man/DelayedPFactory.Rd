@@ -44,14 +44,14 @@ DelayedP$f(c(2.2, 1.0))
 \seealso{
 Parabola2D
 
-Other Problem Environments: 
-\code{\link{DeJongF4Factory}()},
-\code{\link{Parabola2DEarlyFactory}()},
-\code{\link{Parabola2DErrFactory}()},
-\code{\link{Parabola2DFactory}()},
+Other Problem Environments:
+\code{\link[=DeJongF4Factory]{DeJongF4Factory()}},
+\code{\link[=Parabola2DEarlyFactory]{Parabola2DEarlyFactory()}},
+\code{\link[=Parabola2DErrFactory]{Parabola2DErrFactory()}},
+\code{\link[=Parabola2DFactory]{Parabola2DFactory()}},
 \code{\link{envXOR}},
 \code{\link{lau15}},
-\code{\link{newEnvXOR}()},
-\code{\link{newTSP}()}
+\code{\link[=newEnvXOR]{newEnvXOR()}},
+\code{\link[=newTSP]{newTSP()}}
 }
 \concept{Problem Environments}

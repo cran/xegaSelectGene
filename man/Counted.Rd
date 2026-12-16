@@ -29,9 +29,9 @@ A counted function.
     testCounter("Show")
 }
 \seealso{
-Other Performance Measurement: 
-\code{\link{Timed}()},
-\code{\link{newCounter}()},
-\code{\link{newTimer}()}
+Other Performance Measurement:
+\code{\link[=Timed]{Timed()}},
+\code{\link[=newCounter]{newCounter()}},
+\code{\link[=newTimer]{newTimer()}}
 }
 \concept{Performance Measurement}
